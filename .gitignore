@@ -64,3 +64,5 @@ rsconnect/
 .Rprofile
 ref
 ldsc-python3
+
+script/template.R
